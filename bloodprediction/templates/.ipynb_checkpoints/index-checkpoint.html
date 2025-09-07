@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Demand Prediction</title>
+</head>
+<body>
+    <h2>Predict Units Requested</h2>
+    <form action="/predict" method="post">
+        <label>Month:</label>
+        <input type="number" name="Month" min="1" max="12" required><br><br>
+
+        <label>Day of Week:</label>
+        <input type="number" name="DayOfWeek" min="1" max="7" required><br><br>
+
+        <label>Past Requests:</label>
+        <input type="number" name="PastRequests" required><br><br>
+
+        <label>Temperature:</label>
+        <input type="number" name="Temperature" required><br><br>
+
+        <label>Holiday:</label>
+        <input type="radio" name="Holiday" value="1"> Yes
+        <input type="radio" name="Holiday" value="0" checked> No <br><br>
+
+        <label>Blood Type:</label><br>
+        <input type="checkbox" name="BloodType" value="bl_A+"> A+<br>
+        <input type="checkbox" name="BloodType" value="bl_A-"> A-<br>
+        <input type="checkbox" name="BloodType" value="bl_AB+"> AB+<br>
+        <input type="checkbox" name="BloodType" value="bl_AB-"> AB-<br>
+        <input type="checkbox" name="BloodType" value="bl_B+"> B+<br>
+        <input type="checkbox" name="BloodType" value="bl_B-"> B-<br>
+        <input type="checkbox" name="BloodType" value="bl_O+"> O+<br>
+        <input type="checkbox" name="BloodType" value="bl_O-"> O-<br><br>
+
+        <label>Region:</label>
+        <select name="Region">
+            <option value="rg_Colombo">Colombo</option>
+            <option value="rg_Galle">Galle</option>
+            <option value="rg_Jaffna">Jaffna</option>
+            <option value="rg_Kandy">Kandy</option>
+            <!-- Add more regions here -->
+        </select><br><br>
+
+        <label>Select Model:</label>
+        <select name="Model">
+            <option value="linear">Linear Regression</option>
+            <option value="tree">Decision Tree</option>
+            <option value="rf">Random Forest</option>
+        </select><br><br>
+
+        <input type="submit" value="Predict">
+    </form>
+
+    {% if prediction %}
+        <h3>Predicted Units Requested: {{ prediction }}</h3>
+    {% endif %}
+</body>
+</html>

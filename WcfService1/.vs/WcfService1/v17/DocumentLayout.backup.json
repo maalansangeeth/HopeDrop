@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\hope drop\\WcfService1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10A4E524-BD71-4F3A-93DC-7A441DB854DD}|WcfService1\\WcfService1.csproj|d:\\hope drop\\wcfservice1\\wcfservice1\\service1.svc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A4E524-BD71-4F3A-93DC-7A441DB854DD}|WcfService1\\WcfService1.csproj|solutionrelative:wcfservice1\\service1.svc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A4E524-BD71-4F3A-93DC-7A441DB854DD}|WcfService1\\WcfService1.csproj|D:\\hope drop\\WcfService1\\wcfservice1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{10A4E524-BD71-4F3A-93DC-7A441DB854DD}|WcfService1\\WcfService1.csproj|solutionrelative:wcfservice1\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10A4E524-BD71-4F3A-93DC-7A441DB854DD}|WcfService1\\WcfService1.csproj|D:\\hope drop\\WcfService1\\wcfservice1\\iservice1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10A4E524-BD71-4F3A-93DC-7A441DB854DD}|WcfService1\\WcfService1.csproj|solutionrelative:wcfservice1\\iservice1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\hope drop\\WcfService1\\WcfService1\\Web.config",
+              "RelativeDocumentMoniker": "WcfService1\\Web.config",
+              "ToolTip": "D:\\hope drop\\WcfService1\\WcfService1\\Web.config",
+              "RelativeToolTip": "WcfService1\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-26T17:22:24.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IService1.cs",
+              "DocumentMoniker": "D:\\hope drop\\WcfService1\\WcfService1\\IService1.cs",
+              "RelativeDocumentMoniker": "WcfService1\\IService1.cs",
+              "ToolTip": "D:\\hope drop\\WcfService1\\WcfService1\\IService1.cs",
+              "RelativeToolTip": "WcfService1\\IService1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T19:22:29.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Service1.svc.cs",
+              "DocumentMoniker": "D:\\hope drop\\WcfService1\\WcfService1\\Service1.svc.cs",
+              "RelativeDocumentMoniker": "WcfService1\\Service1.svc.cs",
+              "ToolTip": "D:\\hope drop\\WcfService1\\WcfService1\\Service1.svc.cs",
+              "RelativeToolTip": "WcfService1\\Service1.svc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T19:13:54.045Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

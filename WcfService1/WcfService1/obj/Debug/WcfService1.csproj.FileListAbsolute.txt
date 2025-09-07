@@ -1,0 +1,7 @@
+D:\hope drop\WcfService1\WcfService1\bin\WcfService1.dll.config
+D:\hope drop\WcfService1\WcfService1\bin\WcfService1.dll
+D:\hope drop\WcfService1\WcfService1\bin\WcfService1.pdb
+D:\hope drop\WcfService1\WcfService1\obj\Debug\WcfService1.csproj.AssemblyReference.cache
+D:\hope drop\WcfService1\WcfService1\obj\Debug\WcfService1.csproj.CoreCompileInputs.cache
+D:\hope drop\WcfService1\WcfService1\obj\Debug\WcfService1.dll
+D:\hope drop\WcfService1\WcfService1\obj\Debug\WcfService1.pdb
